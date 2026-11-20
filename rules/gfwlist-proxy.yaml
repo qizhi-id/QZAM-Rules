@@ -1,5 +1,5 @@
 # Derived from GFWList: https://github.com/gfwlist/gfwlist
-# Modified by QZAM on 2026-11-14: domain-only normalization, reviewed exclusions and YAML formatting.
+# Modified by QZAM on 2026-11-20: domain-only normalization, reviewed exclusions and YAML formatting.
 # License: GNU LGPL 2.1; see COPYING.txt in this repository.
 payload:
 - DOMAIN-SUFFIX,000webhost.com
@@ -954,6 +954,7 @@ payload:
 - DOMAIN-SUFFIX,dtiblog.com
 - DOMAIN-SUFFIX,dtic.mil
 - DOMAIN-SUFFIX,dubox.com
+- DOMAIN-SUFFIX,duck.ai
 - DOMAIN-SUFFIX,duck.com
 - DOMAIN-SUFFIX,duckduckgo.com
 - DOMAIN-SUFFIX,duckmylife.com
@@ -1276,9 +1277,9 @@ payload:
 - DOMAIN-SUFFIX,gabocorp.com
 - DOMAIN-SUFFIX,gagaoolala.com
 - DOMAIN-SUFFIX,galenwu.com
-- DOMAIN-SUFFIX,game735.com
 - DOMAIN-SUFFIX,gamer.com.tw
 - DOMAIN-SUFFIX,gamez.com.tw
+- DOMAIN-SUFFIX,gamma.app
 - DOMAIN-SUFFIX,ganjing.com
 - DOMAIN-SUFFIX,ganjingworld.com
 - DOMAIN-SUFFIX,gaoming.net
@@ -3137,6 +3138,7 @@ payload:
 - DOMAIN-SUFFIX,sosreader.com
 - DOMAIN-SUFFIX,sotwe.com
 - DOMAIN-SUFFIX,soulcaliburhentai.net
+- DOMAIN-SUFFIX,soulogic.com
 - DOMAIN-SUFFIX,soundcloud.com
 - DOMAIN-SUFFIX,soundofhope.org
 - DOMAIN-SUFFIX,soundon.fm
