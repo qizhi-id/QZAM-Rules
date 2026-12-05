@@ -1,9 +1,9 @@
 {
   "source_kind": "gfwlist-autoproxy-base64",
-  "source_sha256_decoded": "1c89d0c2612b1ff0c94f4d7ef9b734bfff6b4a4b9b053d3bf8f1735b38c2afb5",
-  "effective_entries": 4465,
+  "source_sha256_decoded": "bbd75b5ff6103fe7201ea71a29eb82a89171cfc30d32e18f269e072ba805a6a5",
+  "effective_entries": 4468,
   "direct_domains": 31,
-  "proxy_domains": 4142,
+  "proxy_domains": 4145,
   "unsupported_count": 292,
   "unsupported_sha256": [
     "00615e4abdcea22bf62340e2d5e2f4849fc12adf63edf1e6d05a0a836175e765",

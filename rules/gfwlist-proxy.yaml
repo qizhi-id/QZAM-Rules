@@ -1,5 +1,5 @@
 # Derived from GFWList: https://github.com/gfwlist/gfwlist
-# Modified by QZAM on 2026-11-27: domain-only normalization, reviewed exclusions and YAML formatting.
+# Modified by QZAM on 2026-12-05: domain-only normalization, reviewed exclusions and YAML formatting.
 # License: GNU LGPL 2.1; see COPYING.txt in this repository.
 payload:
 - DOMAIN-SUFFIX,000webhost.com
@@ -2856,6 +2856,7 @@ payload:
 - DOMAIN-SUFFIX,pximg.net
 - DOMAIN-SUFFIX,python.com.tw
 - DOMAIN-SUFFIX,qbittorrent.org
+- DOMAIN-SUFFIX,qgcmz.com
 - DOMAIN-SUFFIX,qgirl.com.tw
 - DOMAIN-SUFFIX,qi-gong.me
 - DOMAIN-SUFFIX,qianbai.tw
@@ -3786,6 +3787,7 @@ payload:
 - DOMAIN-SUFFIX,vultryhw.com
 - DOMAIN-SUFFIX,w-pool.com
 - DOMAIN-SUFFIX,waffle1999.com
+- DOMAIN-SUFFIX,waifulabs.com
 - DOMAIN-SUFFIX,wainao.me
 - DOMAIN-SUFFIX,walletconnect.com
 - DOMAIN-SUFFIX,walletconnect.org
@@ -3995,6 +3997,7 @@ payload:
 - DOMAIN-SUFFIX,xn--noss43i.com
 - DOMAIN-SUFFIX,xn--oiq.cc
 - DOMAIN-SUFFIX,xn--p8j9a0d9c9a.xn--q9jyb4c
+- DOMAIN-SUFFIX,xn--tiq30f9x7a5ym3tz.com
 - DOMAIN-SUFFIX,xn--u2u927b.com
 - DOMAIN-SUFFIX,xn--vuqv2cf7wzyig79c.com
 - DOMAIN-SUFFIX,xnpool.com
