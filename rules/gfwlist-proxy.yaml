@@ -1,5 +1,5 @@
 # Derived from GFWList: https://github.com/gfwlist/gfwlist
-# Modified by QZAM on 2026-12-05: domain-only normalization, reviewed exclusions and YAML formatting.
+# Modified by QZAM on 2026-12-11: domain-only normalization, reviewed exclusions and YAML formatting.
 # License: GNU LGPL 2.1; see COPYING.txt in this repository.
 payload:
 - DOMAIN-SUFFIX,000webhost.com
@@ -511,6 +511,7 @@ payload:
 - DOMAIN-SUFFIX,business.page
 - DOMAIN-SUFFIX,businessinsider.com
 - DOMAIN-SUFFIX,businesstoday.com.tw
+- DOMAIN-SUFFIX,buygpt.pro
 - DOMAIN-SUFFIX,buzzorange.com
 - DOMAIN-SUFFIX,buzzsprout.com
 - DOMAIN-SUFFIX,bvpn.com
@@ -738,6 +739,7 @@ payload:
 - DOMAIN-SUFFIX,codeskulptor.org
 - DOMAIN-SUFFIX,cofacts.tw
 - DOMAIN-SUFFIX,coffeemanga.to
+- DOMAIN-SUFFIX,cohere.com
 - DOMAIN-SUFFIX,coinbase.com
 - DOMAIN-SUFFIX,coinbene.com
 - DOMAIN-SUFFIX,coinex.com
