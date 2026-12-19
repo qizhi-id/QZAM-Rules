@@ -1,5 +1,5 @@
 # Derived from GFWList: https://github.com/gfwlist/gfwlist
-# Modified by QZAM on 2026-12-18: domain-only normalization, reviewed exclusions and YAML formatting.
+# Modified by QZAM on 2026-12-19: domain-only normalization, reviewed exclusions and YAML formatting.
 # License: GNU LGPL 2.1; see COPYING.txt in this repository.
 payload:
 - DOMAIN-SUFFIX,000webhost.com
@@ -1001,6 +1001,7 @@ payload:
 - DOMAIN-SUFFIX,eesti.ee
 - DOMAIN-SUFFIX,eevpn.com
 - DOMAIN-SUFFIX,efksoft.com
+- DOMAIN-SUFFIX,ehgt.org
 - DOMAIN-SUFFIX,eic-av.com
 - DOMAIN-SUFFIX,eireinikotaerukai.com
 - DOMAIN-SUFFIX,eksisozluk.com
@@ -1961,6 +1962,7 @@ payload:
 - DOMAIN-SUFFIX,itemfix.com
 - DOMAIN-SUFFIX,itiger.com
 - DOMAIN-SUFFIX,itigerup.com
+- DOMAIN-SUFFIX,itsacg.com
 - DOMAIN-SUFFIX,itshidden.com
 - DOMAIN-SUFFIX,iuhrdf.org
 - DOMAIN-SUFFIX,ivacy.com
@@ -2502,6 +2504,7 @@ payload:
 - DOMAIN-SUFFIX,nfscofficial.com
 - DOMAIN-SUFFIX,nftstorage.link
 - DOMAIN-SUFFIX,nga.mil
+- DOMAIN-SUFFIX,nhentai.com
 - DOMAIN-SUFFIX,nhentai.net
 - DOMAIN-SUFFIX,nic.cz.cc
 - DOMAIN-SUFFIX,nic.gov

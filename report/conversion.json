@@ -1,10 +1,10 @@
 {
   "source_kind": "gfwlist-autoproxy-base64",
-  "source_sha256_decoded": "96e90fde6398521ac694a50510a315661cbdb6ea724b56c5ff98d74a9ef67aaf",
-  "effective_entries": 4471,
+  "source_sha256_decoded": "a471e6ebb6e14d09e325a3cf8bbfbece4933c942ee9e3dbf0d02ca9e948721b1",
+  "effective_entries": 4473,
   "direct_domains": 31,
-  "proxy_domains": 4148,
-  "unsupported_count": 292,
+  "proxy_domains": 4151,
+  "unsupported_count": 291,
   "unsupported_sha256": [
     "00615e4abdcea22bf62340e2d5e2f4849fc12adf63edf1e6d05a0a836175e765",
     "00f7e1af2cc6a95179b4c205a937b83d93888e9c614ac1046e1359123ee178bf",
@@ -221,7 +221,6 @@
     "c41b68294b25f01364e243e37cfd5f6226ec016f10adcce06111ac4d7a403453",
     "c5253f50b0f2571140f495ff02fc91c116631c486df6cf226f18caad777ca454",
     "c54c0b448a2bf8bcf5760e1f1cb1bf715530329dda46c6d28eb3f6c95f763727",
-    "c615c5f2d3ba7c7115b536761168187472b90e3b1dd8121a678053a66f4fdb40",
     "c68153f949a113553b262c6367314b352997d1c67e96e039853295beba8fb781",
     "c7dd926fa200cb9d26724809576e17a203c577ef44755617a7170d4ee311d90c",
     "c80927c3737836e5c9946cc60fa438e1a686ad7a153561244348c3c515cad918",
@@ -1376,11 +1375,6 @@
       "original_rule": "|http://online.recoveryversion.org"
     },
     {
-      "sha256": "c615c5f2d3ba7c7115b536761168187472b90e3b1dd8121a678053a66f4fdb40",
-      "reason": "WILDCARD_OR_PATH",
-      "original_rule": "@@||*.tokenplus.app"
-    },
-    {
       "sha256": "c68153f949a113553b262c6367314b352997d1c67e96e039853295beba8fb781",
       "reason": "URL_SCHEME_OR_PATH",
       "original_rule": "|http://ofile.org"
@@ -1766,13 +1760,15 @@
     "REGEX_URL_MATCH": 1,
     "SUBSTRING_OR_OTHER": 2,
     "URL_SCHEME_OR_PATH": 279,
-    "WILDCARD_OR_PATH": 7
+    "WILDCARD_OR_PATH": 6
   },
   "direct_proxy_collision_count": 0,
   "direct_proxy_collisions": [],
   "conversion_semantics": "domain-anchor to DOMAIN-SUFFIX projection; un-terminated ||host may differ at URL host boundary; URL/path/regex/substring excluded",
   "unreviewed_sha256": [],
   "unreviewed_count": 0,
-  "stale_approvals": [],
+  "stale_approvals": [
+    "c615c5f2d3ba7c7115b536761168187472b90e3b1dd8121a678053a66f4fdb40"
+  ],
   "unreviewed_collisions": []
 }
